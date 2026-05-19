@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/freelance/static/css/main.3a36e5c2.css",
+    "main.js": "/freelance/static/js/main.53645284.js",
+    "static/media/bootstrap-icons.woff?": "/freelance/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/freelance/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "index.html": "/freelance/index.html",
+    "main.3a36e5c2.css.map": "/freelance/static/css/main.3a36e5c2.css.map",
+    "main.53645284.js.map": "/freelance/static/js/main.53645284.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3a36e5c2.css",
+    "static/js/main.53645284.js"
+  ]
+}
